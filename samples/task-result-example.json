@@ -1,0 +1,13 @@
+{
+  "gatewayCode": "GW-001",
+  "deviceCode": "AC-001",
+  "commandType": "POWER_ON",
+  "success": true,
+  "exitCode": 0,
+  "stdout": "['ok']",
+  "stderr": "",
+  "runningStatus": "1",
+  "power": "on",
+  "mode": "cool",
+  "targetTemperature": 27
+}
